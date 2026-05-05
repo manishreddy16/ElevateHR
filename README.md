@@ -90,3 +90,7 @@ src/
 - **TypeScript**: Typed JavaScript
 - **Axios**: HTTP client for API requests
 - **Bootstrap 5**: CSS framework for responsive design
+
+**##ScreenShot**
+
+![image](https://github.com/manishreddy16/ElevateHR/blob/main/src/assets/image.png)
